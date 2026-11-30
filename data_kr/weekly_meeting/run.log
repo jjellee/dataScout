@@ -75,3 +75,34 @@ KRX 로그인 완료.
 2026-11-21 07:01:26,878 INFO PDF 한 장 높이 10516px (110인치)
 2026-11-21 07:01:26,878 INFO PDF 저장 /home/inhyuk/projects/dataScout/data_kr/weekly_meeting/weekly_meeting_20261123.pdf (2.3 MB)
 2026-11-21 07:01:31,077 INFO Telegram upload OK
+2026-11-28 07:00:01,391 INFO 주간회의 자료: 회의일 2026-11-30, 리뷰 2026-11-23~2026-11-29
+2026-11-28 07:00:03,206 INFO 테마 미분류 1종목 분류
+2026-11-28 07:00:05,664 INFO Claude CLI response generated (subscription, haiku).
+2026-11-28 07:00:05,664 INFO 테마 분류 1/1 배치 (1종목)
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 851, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 815, in main
+    earn = load_earnings(w0, w1)
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in load_earnings
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 7207, in sort_values
+    indexer = nargsort(
+        k, kind=kind, ascending=ascending, na_position=na_position, key=key
+    )
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 401, in nargsort
+    items = ensure_key_mapped(items, key)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 569, in ensure_key_mapped
+    result = key(values.copy())
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in <lambda>
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+                                                                         ~~~~~^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 1719, in abs
+    res_mgr = self._mgr.apply(np.abs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 361, in apply
+    applied = b.apply(f, **kwargs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 395, in apply
+    result = func(self.values, **kwargs)
+TypeError: bad operand type for abs(): 'NoneType'

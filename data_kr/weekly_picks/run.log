@@ -218,3 +218,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
 2026-11-25 09:30:02,237 INFO 실행 조건: False (오늘은 거래일)
 2026-11-26 09:30:01,610 INFO 실행 조건: False (오늘은 거래일)
 2026-11-27 09:30:02,162 INFO 실행 조건: False (오늘은 거래일)
+2026-11-28 09:30:01,532 INFO 실행 조건: True (주간 마지막 거래일 다음 휴장일)
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/weekly_picks_report.py", line 475, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/weekly_picks_report.py", line 436, in main
+    earn = wmr.load_earnings(w0, w1)
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in load_earnings
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 7207, in sort_values
+    indexer = nargsort(
+        k, kind=kind, ascending=ascending, na_position=na_position, key=key
+    )
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 401, in nargsort
+    items = ensure_key_mapped(items, key)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 569, in ensure_key_mapped
+    result = key(values.copy())
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in <lambda>
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+                                                                         ~~~~~^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 1719, in abs
+    res_mgr = self._mgr.apply(np.abs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 361, in apply
+    applied = b.apply(f, **kwargs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 395, in apply
+    result = func(self.values, **kwargs)
+TypeError: bad operand type for abs(): 'NoneType'
