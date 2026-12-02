@@ -23379,3 +23379,41 @@
 2026-12-01 08:50:08,448 - INFO - 워치리스트 트랙: 신규 전문 관문 129 → 0종목
 2026-12-01 08:50:08,448 - INFO - 최종 선정: 0종목 (워치리스트 0 + 전체시장 0)
 2026-12-01 08:50:08,448 - INFO - 조건을 만족하는 종목이 없습니다. 종료합니다.
+2026-12-02 08:50:04,807 - INFO - Nasdaq 스크리너 수신: 7375종목
+2026-12-02 08:50:05,673 - INFO - 1차(상승률·시총·거래대금) 통과: 94종목
+2026-12-02 08:50:08,223 - INFO - 2차(거래량 급증 2.0배↑) 통과: 12종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-02 08:50:08,291 - INFO - 전체시장 트랙: 신규 전문 관문 12 → 1종목 (SMMT[stockanalysis 2026-11-30])
+2026-12-02 08:50:09,087 - INFO - 3차(펀더멘털) 통과: 0종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-02 08:50:09,467 - INFO - 워치리스트 트랙: 신규 전문 관문 93 → 3종목 (SMMT[stockanalysis 2026-11-30], RXRX[stockanalysis 2026-12-01], RBRK[stockanalysis 2026-11-30])
+2026-12-02 08:50:10,234 - INFO - 워치리스트 트랙: 3종목 (SMMT +92.0%, RXRX +12.2%, RBRK +3.3%)
+2026-12-02 08:50:15,350 - INFO - 최종 선정: 3종목 (워치리스트 3 + 전체시장 0)
+
+선정 종목
+  ★WL SMMT   + 92.00%  vol×10.8    $16.32B  score=0.650  TTM FCF 적자
+  ★WL RXRX   + 12.18%  vol× 1.8     $1.89B  score=0.530  매출 YoY +262.3%, QoQ +147.2%, 영업적자(-682.2%)
+  ★WL RBRK   +  3.33%  vol× 3.3    $24.18B  score=0.581  매출 YoY +37.9%, QoQ +10.4%, 영업적자(-16.8%)
+
+2026-12-02 08:50:15,350 - INFO - 텔레그램 발송 대상: sa-transcripts 채널
+2026-12-02 08:50:16,333 - INFO - [1/3] SMMT 분석 시작
+2026-12-02 08:50:47,863 - INFO - SMMT: transcript 2건 확보 — 2026-11-30 Investor update Transcript, 2026-11-04 EGM 2026 Transcript
+2026-12-02 08:50:47,864 - INFO - SMMT: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 22,888자)
+2026-12-02 08:52:56,668 - INFO - Antigravity CLI response generated (subscription, gemini-4-neon-high, in 25931/out 14125 tok, 124s).
+2026-12-02 08:52:56,782 - INFO - SMMT: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-02/SMMT_2026-12-02.html
+2026-12-02 08:52:56,782 - INFO - [2/3] RXRX 분석 시작
+2026-12-02 08:52:56,785 - INFO - RXRX: SEC 원문 다운로드 중…
+2026-12-02 08:52:58,859 - INFO - RXRX: complete: saved=0 skipped=116 errors=0 requests=7 manifest={'error': 2, 'saved': 116151, 'unavailable': 8}
+2026-12-02 08:54:54,408 - INFO - RXRX: transcript 2건 확보 — 2026-12-01 Citi Annual Global Healthcare Conference 2026, 2026-11-30 9th Annual Evercore ISI HealthCONx Conference
+2026-12-02 08:54:54,409 - INFO - RXRX: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-02 08:57:02,956 - INFO - Antigravity CLI response generated (subscription, gemini-4-neon-high, in 23003/out 15130 tok, 124s).
+2026-12-02 08:57:03,082 - INFO - RXRX: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-02/RXRX_2026-12-02.html
+2026-12-02 08:57:03,082 - INFO - [3/3] RBRK 분석 시작
+2026-12-02 08:58:40,879 - INFO - RBRK: transcript 2건 확보 — 2026-11-30 Q3 2027 Transcript, 2026-11-10 Cloud Resilience Summit 2026 Transcript
+2026-12-02 08:58:40,880 - INFO - RBRK: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-02 09:00:36,595 - INFO - Antigravity CLI response generated (subscription, gemini-4-neon-high, in 25828/out 13184 tok, 111s).
+2026-12-02 09:00:36,708 - INFO - RBRK: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-02/RBRK_2026-12-02.html
+2026-12-02 09:00:36,709 - INFO - 발송 보류 3종목(판정 미달): SMMT(관망), RXRX(관망), RBRK(보통)
+2026-12-02 09:00:38,631 - INFO - 완료: 3종목 리포트 생성 · 텔레그램 발송
