@@ -318015,3 +318015,884 @@ Step 5: Checking for Japan export data updates (16 HS codes)...
 2026-12-04 20:31:06,610 - INFO - Done.
  no data
 Step 6: Committing and pushing to GitHub...
+[main 14f13de5eb] auto: daily market data, screening, DART, KR insider and Japan exports update [skip ci]
+ 886 files changed, 2405307 insertions(+), 7509 deletions(-)
+ create mode 100644 data_dart/20261127/20261127001899.html
+ create mode 100644 data_dart/20261202/20261202000002.html
+ create mode 100644 data_dart/20261202/20261202000019.html
+ create mode 100644 data_dart/20261202/20261202000033.html
+ create mode 100644 data_dart/20261202/20261202000054.html
+ create mode 100644 data_dart/20261202/20261202000057.html
+ create mode 100644 data_dart/20261202/20261202000062.html
+ create mode 100644 data_dart/20261202/20261202000063.html
+ create mode 100644 data_dart/20261202/20261202000069.html
+ create mode 100644 data_dart/20261202/20261202000070.html
+ create mode 100644 data_dart/20261202/20261202000073.html
+ create mode 100644 data_dart/20261202/20261202000074.html
+ create mode 100644 data_dart/20261202/20261202000075.html
+ create mode 100644 data_dart/20261202/20261202000077.html
+ create mode 100644 data_dart/20261202/20261202000083.html
+ create mode 100644 data_dart/20261202/20261202000086.html
+ create mode 100644 data_dart/20261202/20261202000088.html
+ create mode 100644 data_dart/20261202/20261202000090.html
+ create mode 100644 data_dart/20261202/20261202000104.html
+ create mode 100644 data_dart/20261202/20261202000107.html
+ create mode 100644 data_dart/20261202/20261202000114.html
+ create mode 100644 data_dart/20261202/20261202000115.html
+ create mode 100644 data_dart/20261202/20261202000116.html
+ create mode 100644 data_dart/20261202/20261202000117.html
+ create mode 100644 data_dart/20261202/20261202000120.html
+ create mode 100644 data_dart/20261202/20261202000127.html
+ create mode 100644 data_dart/20261202/20261202000128.html
+ create mode 100644 data_dart/20261202/20261202000129.html
+ create mode 100644 data_dart/20261202/20261202000131.html
+ create mode 100644 data_dart/20261202/20261202000132.html
+ create mode 100644 data_dart/20261202/20261202000133.html
+ create mode 100644 data_dart/20261202/20261202000134.html
+ create mode 100644 data_dart/20261202/20261202000135.html
+ create mode 100644 data_dart/20261202/20261202000137.html
+ create mode 100644 data_dart/20261202/20261202000139.html
+ create mode 100644 data_dart/20261202/20261202000141.html
+ create mode 100644 data_dart/20261202/20261202000145.html
+ create mode 100644 data_dart/20261202/20261202000147.html
+ create mode 100644 data_dart/20261202/20261202000152.html
+ create mode 100644 data_dart/20261202/20261202000156.html
+ create mode 100644 data_dart/20261202/20261202000157.html
+ create mode 100644 data_dart/20261202/20261202000159.html
+ create mode 100644 data_dart/20261202/20261202000164.html
+ create mode 100644 data_dart/20261202/20261202000173.html
+ create mode 100644 data_dart/20261202/20261202000174.html
+ create mode 100644 data_dart/20261202/20261202000187.html
+ create mode 100644 data_dart/20261202/20261202000188.html
+ create mode 100644 data_dart/20261202/20261202000194.html
+ create mode 100644 data_dart/20261202/20261202000195.html
+ create mode 100644 data_dart/20261202/20261202000196.html
+ create mode 100644 data_dart/20261202/20261202000197.html
+ create mode 100644 data_dart/20261202/20261202000198.html
+ create mode 100644 data_dart/20261202/20261202000199.html
+ create mode 100644 data_dart/20261202/20261202000201.html
+ create mode 100644 data_dart/20261202/20261202000202.html
+ create mode 100644 data_dart/20261202/20261202000203.html
+ create mode 100644 data_dart/20261202/20261202000227.html
+ create mode 100644 data_dart/20261202/20261202000228.html
+ create mode 100644 data_dart/20261202/20261202000229.html
+ create mode 100644 data_dart/20261202/20261202000236.html
+ create mode 100644 data_dart/20261202/20261202000239.html
+ create mode 100644 data_dart/20261202/20261202000240.html
+ create mode 100644 data_dart/20261202/20261202000258.html
+ create mode 100644 data_dart/20261202/20261202000260.html
+ create mode 100644 data_dart/20261202/20261202000261.html
+ create mode 100644 data_dart/20261202/20261202000263.html
+ create mode 100644 data_dart/20261202/20261202000264.html
+ create mode 100644 data_dart/20261202/20261202000269.html
+ create mode 100644 data_dart/20261202/20261202000275.html
+ create mode 100644 data_dart/20261202/20261202000284.html
+ create mode 100644 data_dart/20261202/20261202000288.html
+ create mode 100644 data_dart/20261202/20261202000290.html
+ create mode 100644 data_dart/20261202/20261202000294.html
+ create mode 100644 data_dart/20261202/20261202000298.html
+ create mode 100644 data_dart/20261202/20261202000302.html
+ create mode 100644 data_dart/20261202/20261202000305.html
+ create mode 100644 data_dart/20261202/20261202000309.html
+ create mode 100644 data_dart/20261202/20261202000315.html
+ create mode 100644 data_dart/20261202/20261202000316.html
+ create mode 100644 data_dart/20261202/20261202000319.html
+ create mode 100644 data_dart/20261202/20261202000325.html
+ create mode 100644 data_dart/20261202/20261202000329.html
+ create mode 100644 data_dart/20261202/20261202000336.html
+ create mode 100644 data_dart/20261202/20261202000337.html
+ create mode 100644 data_dart/20261202/20261202000347.html
+ create mode 100644 data_dart/20261202/20261202000349.html
+ create mode 100644 data_dart/20261202/20261202000351.html
+ create mode 100644 data_dart/20261202/20261202000352.html
+ create mode 100644 data_dart/20261202/20261202000357.html
+ create mode 100644 data_dart/20261202/20261202000358.html
+ create mode 100644 data_dart/20261202/20261202000359.html
+ create mode 100644 data_dart/20261202/20261202000362.html
+ create mode 100644 data_dart/20261202/20261202000366.html
+ create mode 100644 data_dart/20261202/20261202000368.html
+ create mode 100644 data_dart/20261202/20261202000397.html
+ create mode 100644 data_dart/20261202/20261202000408.html
+ create mode 100644 data_dart/20261202/20261202000415.html
+ create mode 100644 data_dart/20261202/20261202000436.html
+ create mode 100644 data_dart/20261202/20261202000437.html
+ create mode 100644 data_dart/20261202/20261202000440.html
+ create mode 100644 data_dart/20261202/20261202600276.html
+ create mode 100644 data_dart/20261202/20261202600278.html
+ create mode 100644 data_dart/20261202/20261202600452.html
+ create mode 100644 data_dart/20261202/20261202800076.html
+ create mode 100644 data_dart/20261202/20261202800088.html
+ create mode 100644 data_dart/20261202/20261202800145.html
+ create mode 100644 data_dart/20261202/20261202800150.html
+ create mode 100644 data_dart/20261202/20261202800161.html
+ create mode 100644 data_dart/20261202/20261202800173.html
+ create mode 100644 data_dart/20261202/20261202800178.html
+ create mode 100644 data_dart/20261202/20261202800195.html
+ create mode 100644 data_dart/20261202/20261202800206.html
+ create mode 100644 data_dart/20261202/20261202800235.html
+ create mode 100644 data_dart/20261202/20261202800253.html
+ create mode 100644 data_dart/20261202/20261202800291.html
+ create mode 100644 data_dart/20261202/20261202800305.html
+ create mode 100644 data_dart/20261202/20261202800313.html
+ create mode 100644 data_dart/20261202/20261202800322.html
+ create mode 100644 data_dart/20261202/20261202800334.html
+ create mode 100644 data_dart/20261202/20261202800335.html
+ create mode 100644 data_dart/20261202/20261202800336.html
+ create mode 100644 data_dart/20261202/20261202800338.html
+ create mode 100644 data_dart/20261202/20261202800348.html
+ create mode 100644 data_dart/20261202/20261202800361.html
+ create mode 100644 data_dart/20261202/20261202800363.html
+ create mode 100644 data_dart/20261202/20261202800371.html
+ create mode 100644 data_dart/20261202/20261202800405.html
+ create mode 100644 data_dart/20261202/20261202800409.html
+ create mode 100644 data_dart/20261202/20261202800434.html
+ create mode 100644 data_dart/20261202/20261202800540.html
+ create mode 100644 data_dart/20261202/20261202800554.html
+ create mode 100644 data_dart/20261202/20261202800599.html
+ create mode 100644 data_dart/20261202/20261202800609.html
+ create mode 100644 data_dart/20261202/20261202800613.html
+ create mode 100644 data_dart/20261202/20261202800624.html
+ create mode 100644 data_dart/20261202/20261202800647.html
+ create mode 100644 data_dart/20261202/20261202800661.html
+ create mode 100644 data_dart/20261202/20261202800685.html
+ create mode 100644 data_dart/20261202/20261202800686.html
+ create mode 100644 data_dart/20261202/20261202800689.html
+ create mode 100644 data_dart/20261202/20261202900068.html
+ create mode 100644 data_dart/20261202/20261202900073.html
+ create mode 100644 data_dart/20261202/20261202900085.html
+ create mode 100644 data_dart/20261202/20261202900091.html
+ create mode 100644 data_dart/20261202/20261202900092.html
+ create mode 100644 data_dart/20261202/20261202900100.html
+ create mode 100644 data_dart/20261202/20261202900108.html
+ create mode 100644 data_dart/20261202/20261202900111.html
+ create mode 100644 data_dart/20261202/20261202900112.html
+ create mode 100644 data_dart/20261202/20261202900256.html
+ create mode 100644 data_dart/20261202/20261202900262.html
+ create mode 100644 data_dart/20261202/20261202900302.html
+ create mode 100644 data_dart/20261202/20261202900314.html
+ create mode 100644 data_dart/20261202/20261202900317.html
+ create mode 100644 data_dart/20261202/20261202900342.html
+ create mode 100644 data_dart/20261202/20261202900349.html
+ create mode 100644 data_dart/20261202/20261202900368.html
+ create mode 100644 data_dart/20261202/20261202900381.html
+ create mode 100644 data_dart/20261202/20261202900385.html
+ create mode 100644 data_dart/20261202/20261202900402.html
+ create mode 100644 data_dart/20261202/20261202900423.html
+ create mode 100644 data_dart/20261202/20261202900486.html
+ create mode 100644 data_dart/20261202/20261202900523.html
+ create mode 100644 data_dart/20261202/20261202900526.html
+ create mode 100644 data_dart/20261202/20261202900530.html
+ create mode 100644 data_dart/20261202/20261202900545.html
+ create mode 100644 data_dart/20261202/20261202900552.html
+ create mode 100644 data_dart/20261202/20261202900553.html
+ create mode 100644 data_dart/20261202/20261202900558.html
+ create mode 100644 data_dart/20261202/20261202900563.html
+ create mode 100644 data_dart/20261202/20261202900586.html
+ create mode 100644 data_dart/20261202/20261202900590.html
+ create mode 100644 data_dart/20261202/20261202900594.html
+ create mode 100644 data_dart/20261202/20261202900611.html
+ create mode 100644 data_dart/20261202/20261202900616.html
+ create mode 100644 data_dart/20261202/20261202900618.html
+ create mode 100644 data_dart/20261202/20261202900621.html
+ create mode 100644 data_dart/20261202/20261202900631.html
+ create mode 100644 data_dart/20261202/20261202900645.html
+ create mode 100644 data_dart/20261202/20261202900648.html
+ create mode 100644 data_dart/20261202/20261202900659.html
+ create mode 100644 data_dart/20261202/20261202900671.html
+ create mode 100644 data_dart/20261202/20261202900677.html
+ create mode 100644 data_dart/20261202/20261202900679.html
+ create mode 100644 data_dart/20261202/20261202900696.html
+ create mode 100644 data_dart/20261202/20261202900700.html
+ create mode 100644 data_dart/20261202/20261202900701.html
+ create mode 100644 data_dart/20261202/20261202900706.html
+ create mode 100644 data_dart/20261202/20261202900707.html
+ create mode 100644 data_dart/20261202/20261202900708.html
+ create mode 100644 data_dart/20261202/20261202900710.html
+ create mode 100644 data_dart/20261203/20261202000444.html
+ create mode 100644 data_dart/20261203/20261203000001.html
+ create mode 100644 data_dart/20261203/20261203000002.html
+ create mode 100644 data_dart/20261203/20261203000004.html
+ create mode 100644 data_dart/20261203/20261203000030.html
+ create mode 100644 data_dart/20261203/20261203000058.html
+ create mode 100644 data_dart/20261203/20261203000075.html
+ create mode 100644 data_dart/20261203/20261203000077.html
+ create mode 100644 data_dart/20261203/20261203000084.html
+ create mode 100644 data_dart/20261203/20261203000085.html
+ create mode 100644 data_dart/20261203/20261203000086.html
+ create mode 100644 data_dart/20261203/20261203000087.html
+ create mode 100644 data_dart/20261203/20261203000088.html
+ create mode 100644 data_dart/20261203/20261203000090.html
+ create mode 100644 data_dart/20261203/20261203000091.html
+ create mode 100644 data_dart/20261203/20261203000097.html
+ create mode 100644 data_dart/20261203/20261203000101.html
+ create mode 100644 data_dart/20261203/20261203000102.html
+ create mode 100644 data_dart/20261203/20261203000108.html
+ create mode 100644 data_dart/20261203/20261203000109.html
+ create mode 100644 data_dart/20261203/20261203000112.html
+ create mode 100644 data_dart/20261203/20261203000117.html
+ create mode 100644 data_dart/20261203/20261203000120.html
+ create mode 100644 data_dart/20261203/20261203000121.html
+ create mode 100644 data_dart/20261203/20261203000126.html
+ create mode 100644 data_dart/20261203/20261203000127.html
+ create mode 100644 data_dart/20261203/20261203000129.html
+ create mode 100644 data_dart/20261203/20261203000133.html
+ create mode 100644 data_dart/20261203/20261203000137.html
+ create mode 100644 data_dart/20261203/20261203000141.html
+ create mode 100644 data_dart/20261203/20261203000146.html
+ create mode 100644 data_dart/20261203/20261203000147.html
+ create mode 100644 data_dart/20261203/20261203000150.html
+ create mode 100644 data_dart/20261203/20261203000156.html
+ create mode 100644 data_dart/20261203/20261203000157.html
+ create mode 100644 data_dart/20261203/20261203000159.html
+ create mode 100644 data_dart/20261203/20261203000166.html
+ create mode 100644 data_dart/20261203/20261203000171.html
+ create mode 100644 data_dart/20261203/20261203000174.html
+ create mode 100644 data_dart/20261203/20261203000176.html
+ create mode 100644 data_dart/20261203/20261203000186.html
+ create mode 100644 data_dart/20261203/20261203000189.html
+ create mode 100644 data_dart/20261203/20261203000191.html
+ create mode 100644 data_dart/20261203/20261203000198.html
+ create mode 100644 data_dart/20261203/20261203000203.html
+ create mode 100644 data_dart/20261203/20261203000207.html
+ create mode 100644 data_dart/20261203/20261203000213.html
+ create mode 100644 data_dart/20261203/20261203000220.html
+ create mode 100644 data_dart/20261203/20261203000233.html
+ create mode 100644 data_dart/20261203/20261203000237.html
+ create mode 100644 data_dart/20261203/20261203000238.html
+ create mode 100644 data_dart/20261203/20261203000240.html
+ create mode 100644 data_dart/20261203/20261203000241.html
+ create mode 100644 data_dart/20261203/20261203000242.html
+ create mode 100644 data_dart/20261203/20261203000245.html
+ create mode 100644 data_dart/20261203/20261203000251.html
+ create mode 100644 data_dart/20261203/20261203000252.html
+ create mode 100644 data_dart/20261203/20261203000263.html
+ create mode 100644 data_dart/20261203/20261203000264.html
+ create mode 100644 data_dart/20261203/20261203000269.html
+ create mode 100644 data_dart/20261203/20261203000272.html
+ create mode 100644 data_dart/20261203/20261203000274.html
+ create mode 100644 data_dart/20261203/20261203000275.html
+ create mode 100644 data_dart/20261203/20261203000277.html
+ create mode 100644 data_dart/20261203/20261203000278.html
+ create mode 100644 data_dart/20261203/20261203000282.html
+ create mode 100644 data_dart/20261203/20261203000285.html
+ create mode 100644 data_dart/20261203/20261203000288.html
+ create mode 100644 data_dart/20261203/20261203000289.html
+ create mode 100644 data_dart/20261203/20261203000295.html
+ create mode 100644 data_dart/20261203/20261203000297.html
+ create mode 100644 data_dart/20261203/20261203000299.html
+ create mode 100644 data_dart/20261203/20261203000301.html
+ create mode 100644 data_dart/20261203/20261203000303.html
+ create mode 100644 data_dart/20261203/20261203000304.html
+ create mode 100644 data_dart/20261203/20261203000305.html
+ create mode 100644 data_dart/20261203/20261203000306.html
+ create mode 100644 data_dart/20261203/20261203000307.html
+ create mode 100644 data_dart/20261203/20261203000309.html
+ create mode 100644 data_dart/20261203/20261203000312.html
+ create mode 100644 data_dart/20261203/20261203000313.html
+ create mode 100644 data_dart/20261203/20261203000314.html
+ create mode 100644 data_dart/20261203/20261203000315.html
+ create mode 100644 data_dart/20261203/20261203000316.html
+ create mode 100644 data_dart/20261203/20261203000317.html
+ create mode 100644 data_dart/20261203/20261203000318.html
+ create mode 100644 data_dart/20261203/20261203000319.html
+ create mode 100644 data_dart/20261203/20261203000322.html
+ create mode 100644 data_dart/20261203/20261203000325.html
+ create mode 100644 data_dart/20261203/20261203000326.html
+ create mode 100644 data_dart/20261203/20261203000328.html
+ create mode 100644 data_dart/20261203/20261203000331.html
+ create mode 100644 data_dart/20261203/20261203000332.html
+ create mode 100644 data_dart/20261203/20261203000333.html
+ create mode 100644 data_dart/20261203/20261203000334.html
+ create mode 100644 data_dart/20261203/20261203000336.html
+ create mode 100644 data_dart/20261203/20261203000338.html
+ create mode 100644 data_dart/20261203/20261203000339.html
+ create mode 100644 data_dart/20261203/20261203000343.html
+ create mode 100644 data_dart/20261203/20261203000344.html
+ create mode 100644 data_dart/20261203/20261203000347.html
+ create mode 100644 data_dart/20261203/20261203000348.html
+ create mode 100644 data_dart/20261203/20261203000350.html
+ create mode 100644 data_dart/20261203/20261203000351.html
+ create mode 100644 data_dart/20261203/20261203000352.html
+ create mode 100644 data_dart/20261203/20261203000354.html
+ create mode 100644 data_dart/20261203/20261203000355.html
+ create mode 100644 data_dart/20261203/20261203000356.html
+ create mode 100644 data_dart/20261203/20261203000358.html
+ create mode 100644 data_dart/20261203/20261203000360.html
+ create mode 100644 data_dart/20261203/20261203000362.html
+ create mode 100644 data_dart/20261203/20261203000364.html
+ create mode 100644 data_dart/20261203/20261203000365.html
+ create mode 100644 data_dart/20261203/20261203000366.html
+ create mode 100644 data_dart/20261203/20261203000367.html
+ create mode 100644 data_dart/20261203/20261203000369.html
+ create mode 100644 data_dart/20261203/20261203000371.html
+ create mode 100644 data_dart/20261203/20261203000372.html
+ create mode 100644 data_dart/20261203/20261203000373.html
+ create mode 100644 data_dart/20261203/20261203000374.html
+ create mode 100644 data_dart/20261203/20261203000377.html
+ create mode 100644 data_dart/20261203/20261203000378.html
+ create mode 100644 data_dart/20261203/20261203000379.html
+ create mode 100644 data_dart/20261203/20261203000380.html
+ create mode 100644 data_dart/20261203/20261203000381.html
+ create mode 100644 data_dart/20261203/20261203000382.html
+ create mode 100644 data_dart/20261203/20261203000383.html
+ create mode 100644 data_dart/20261203/20261203000384.html
+ create mode 100644 data_dart/20261203/20261203000385.html
+ create mode 100644 data_dart/20261203/20261203000386.html
+ create mode 100644 data_dart/20261203/20261203000387.html
+ create mode 100644 data_dart/20261203/20261203000388.html
+ create mode 100644 data_dart/20261203/20261203000389.html
+ create mode 100644 data_dart/20261203/20261203000390.html
+ create mode 100644 data_dart/20261203/20261203000391.html
+ create mode 100644 data_dart/20261203/20261203000392.html
+ create mode 100644 data_dart/20261203/20261203000393.html
+ create mode 100644 data_dart/20261203/20261203000394.html
+ create mode 100644 data_dart/20261203/20261203000395.html
+ create mode 100644 data_dart/20261203/20261203000396.html
+ create mode 100644 data_dart/20261203/20261203000397.html
+ create mode 100644 data_dart/20261203/20261203000400.html
+ create mode 100644 data_dart/20261203/20261203000401.html
+ create mode 100644 data_dart/20261203/20261203000402.html
+ create mode 100644 data_dart/20261203/20261203000403.html
+ create mode 100644 data_dart/20261203/20261203000404.html
+ create mode 100644 data_dart/20261203/20261203000406.html
+ create mode 100644 data_dart/20261203/20261203000407.html
+ create mode 100644 data_dart/20261203/20261203000409.html
+ create mode 100644 data_dart/20261203/20261203000410.html
+ create mode 100644 data_dart/20261203/20261203000412.html
+ create mode 100644 data_dart/20261203/20261203000415.html
+ create mode 100644 data_dart/20261203/20261203000418.html
+ create mode 100644 data_dart/20261203/20261203000419.html
+ create mode 100644 data_dart/20261203/20261203000421.html
+ create mode 100644 data_dart/20261203/20261203000424.html
+ create mode 100644 data_dart/20261203/20261203000425.html
+ create mode 100644 data_dart/20261203/20261203000427.html
+ create mode 100644 data_dart/20261203/20261203000430.html
+ create mode 100644 data_dart/20261203/20261203000432.html
+ create mode 100644 data_dart/20261203/20261203000433.html
+ create mode 100644 data_dart/20261203/20261203000434.html
+ create mode 100644 data_dart/20261203/20261203000435.html
+ create mode 100644 data_dart/20261203/20261203000441.html
+ create mode 100644 data_dart/20261203/20261203000442.html
+ create mode 100644 data_dart/20261203/20261203000443.html
+ create mode 100644 data_dart/20261203/20261203000445.html
+ create mode 100644 data_dart/20261203/20261203000448.html
+ create mode 100644 data_dart/20261203/20261203000449.html
+ create mode 100644 data_dart/20261203/20261203000455.html
+ create mode 100644 data_dart/20261203/20261203000456.html
+ create mode 100644 data_dart/20261203/20261203000458.html
+ create mode 100644 data_dart/20261203/20261203000460.html
+ create mode 100644 data_dart/20261203/20261203000461.html
+ create mode 100644 data_dart/20261203/20261203000462.html
+ create mode 100644 data_dart/20261203/20261203000463.html
+ create mode 100644 data_dart/20261203/20261203000464.html
+ create mode 100644 data_dart/20261203/20261203000466.html
+ create mode 100644 data_dart/20261203/20261203000467.html
+ create mode 100644 data_dart/20261203/20261203000470.html
+ create mode 100644 data_dart/20261203/20261203000471.html
+ create mode 100644 data_dart/20261203/20261203000473.html
+ create mode 100644 data_dart/20261203/20261203000476.html
+ create mode 100644 data_dart/20261203/20261203000477.html
+ create mode 100644 data_dart/20261203/20261203000479.html
+ create mode 100644 data_dart/20261203/20261203000480.html
+ create mode 100644 data_dart/20261203/20261203000482.html
+ create mode 100644 data_dart/20261203/20261203000484.html
+ create mode 100644 data_dart/20261203/20261203000485.html
+ create mode 100644 data_dart/20261203/20261203000486.html
+ create mode 100644 data_dart/20261203/20261203000488.html
+ create mode 100644 data_dart/20261203/20261203000490.html
+ create mode 100644 data_dart/20261203/20261203000492.html
+ create mode 100644 data_dart/20261203/20261203000493.html
+ create mode 100644 data_dart/20261203/20261203000494.html
+ create mode 100644 data_dart/20261203/20261203000495.html
+ create mode 100644 data_dart/20261203/20261203600270.html
+ create mode 100644 data_dart/20261203/20261203600642.html
+ create mode 100644 data_dart/20261203/20261203600818.html
+ create mode 100644 data_dart/20261203/20261203600820.html
+ create mode 100644 data_dart/20261203/20261203800109.html
+ create mode 100644 data_dart/20261203/20261203800150.html
+ create mode 100644 data_dart/20261203/20261203800152.html
+ create mode 100644 data_dart/20261203/20261203800162.html
+ create mode 100644 data_dart/20261203/20261203800220.html
+ create mode 100644 data_dart/20261203/20261203800301.html
+ create mode 100644 data_dart/20261203/20261203800322.html
+ create mode 100644 data_dart/20261203/20261203800344.html
+ create mode 100644 data_dart/20261203/20261203800373.html
+ create mode 100644 data_dart/20261203/20261203800377.html
+ create mode 100644 data_dart/20261203/20261203800383.html
+ create mode 100644 data_dart/20261203/20261203800385.html
+ create mode 100644 data_dart/20261203/20261203800409.html
+ create mode 100644 data_dart/20261203/20261203800415.html
+ create mode 100644 data_dart/20261203/20261203800424.html
+ create mode 100644 data_dart/20261203/20261203800440.html
+ create mode 100644 data_dart/20261203/20261203800444.html
+ create mode 100644 data_dart/20261203/20261203800459.html
+ create mode 100644 data_dart/20261203/20261203800461.html
+ create mode 100644 data_dart/20261203/20261203800468.html
+ create mode 100644 data_dart/20261203/20261203800472.html
+ create mode 100644 data_dart/20261203/20261203800478.html
+ create mode 100644 data_dart/20261203/20261203800482.html
+ create mode 100644 data_dart/20261203/20261203800487.html
+ create mode 100644 data_dart/20261203/20261203800490.html
+ create mode 100644 data_dart/20261203/20261203800492.html
+ create mode 100644 data_dart/20261203/20261203800503.html
+ create mode 100644 data_dart/20261203/20261203800504.html
+ create mode 100644 data_dart/20261203/20261203800511.html
+ create mode 100644 data_dart/20261203/20261203800521.html
+ create mode 100644 data_dart/20261203/20261203800533.html
+ create mode 100644 data_dart/20261203/20261203800545.html
+ create mode 100644 data_dart/20261203/20261203800549.html
+ create mode 100644 data_dart/20261203/20261203800575.html
+ create mode 100644 data_dart/20261203/20261203800592.html
+ create mode 100644 data_dart/20261203/20261203800630.html
+ create mode 100644 data_dart/20261203/20261203800636.html
+ create mode 100644 data_dart/20261203/20261203800641.html
+ create mode 100644 data_dart/20261203/20261203800650.html
+ create mode 100644 data_dart/20261203/20261203800651.html
+ create mode 100644 data_dart/20261203/20261203800664.html
+ create mode 100644 data_dart/20261203/20261203800668.html
+ create mode 100644 data_dart/20261203/20261203800674.html
+ create mode 100644 data_dart/20261203/20261203800684.html
+ create mode 100644 data_dart/20261203/20261203800700.html
+ create mode 100644 data_dart/20261203/20261203800763.html
+ create mode 100644 data_dart/20261203/20261203800768.html
+ create mode 100644 data_dart/20261203/20261203800770.html
+ create mode 100644 data_dart/20261203/20261203800778.html
+ create mode 100644 data_dart/20261203/20261203800790.html
+ create mode 100644 data_dart/20261203/20261203800803.html
+ create mode 100644 data_dart/20261203/20261203800807.html
+ create mode 100644 data_dart/20261203/20261203900146.html
+ create mode 100644 data_dart/20261203/20261203900217.html
+ create mode 100644 data_dart/20261203/20261203900248.html
+ create mode 100644 data_dart/20261203/20261203900266.html
+ create mode 100644 data_dart/20261203/20261203900325.html
+ create mode 100644 data_dart/20261203/20261203900330.html
+ create mode 100644 data_dart/20261203/20261203900346.html
+ create mode 100644 data_dart/20261203/20261203900387.html
+ create mode 100644 data_dart/20261203/20261203900395.html
+ create mode 100644 data_dart/20261203/20261203900402.html
+ create mode 100644 data_dart/20261203/20261203900403.html
+ create mode 100644 data_dart/20261203/20261203900429.html
+ create mode 100644 data_dart/20261203/20261203900442.html
+ create mode 100644 data_dart/20261203/20261203900446.html
+ create mode 100644 data_dart/20261203/20261203900495.html
+ create mode 100644 data_dart/20261203/20261203900509.html
+ create mode 100644 data_dart/20261203/20261203900512.html
+ create mode 100644 data_dart/20261203/20261203900519.html
+ create mode 100644 data_dart/20261203/20261203900522.html
+ create mode 100644 data_dart/20261203/20261203900535.html
+ create mode 100644 data_dart/20261203/20261203900548.html
+ create mode 100644 data_dart/20261203/20261203900550.html
+ create mode 100644 data_dart/20261203/20261203900561.html
+ create mode 100644 data_dart/20261203/20261203900573.html
+ create mode 100644 data_dart/20261203/20261203900588.html
+ create mode 100644 data_dart/20261203/20261203900595.html
+ create mode 100644 data_dart/20261203/20261203900607.html
+ create mode 100644 data_dart/20261203/20261203900617.html
+ create mode 100644 data_dart/20261203/20261203900620.html
+ create mode 100644 data_dart/20261203/20261203900623.html
+ create mode 100644 data_dart/20261203/20261203900637.html
+ create mode 100644 data_dart/20261203/20261203900653.html
+ create mode 100644 data_dart/20261203/20261203900660.html
+ create mode 100644 data_dart/20261203/20261203900663.html
+ create mode 100644 data_dart/20261203/20261203900665.html
+ create mode 100644 data_dart/20261203/20261203900666.html
+ create mode 100644 data_dart/20261203/20261203900667.html
+ create mode 100644 data_dart/20261203/20261203900679.html
+ create mode 100644 data_dart/20261203/20261203900681.html
+ create mode 100644 data_dart/20261203/20261203900687.html
+ create mode 100644 data_dart/20261203/20261203900688.html
+ create mode 100644 data_dart/20261203/20261203900695.html
+ create mode 100644 data_dart/20261203/20261203900704.html
+ create mode 100644 data_dart/20261203/20261203900705.html
+ create mode 100644 data_dart/20261203/20261203900711.html
+ create mode 100644 data_dart/20261203/20261203900764.html
+ create mode 100644 data_dart/20261203/20261203900767.html
+ create mode 100644 data_dart/20261203/20261203900779.html
+ create mode 100644 data_dart/20261203/20261203900780.html
+ create mode 100644 data_dart/20261203/20261203900784.html
+ create mode 100644 data_dart/20261203/20261203900792.html
+ create mode 100644 data_dart/20261203/20261203900797.html
+ create mode 100644 data_dart/20261203/20261203900799.html
+ create mode 100644 data_dart/20261203/20261203900801.html
+ create mode 100644 data_dart/20261203/20261203900802.html
+ create mode 100644 data_dart/20261203/20261203900810.html
+ create mode 100644 data_dart/20261203/20261203900812.html
+ create mode 100644 data_dart/20261203/20261203900821.html
+ create mode 100644 data_dart/20261203/20261203900822.html
+ create mode 100644 data_dart/20261203/20261203900823.html
+ create mode 100644 data_dart/20261203/20261203900826.html
+ create mode 100644 data_dart/20261204/20261203000502.html
+ create mode 100644 data_dart/20261204/20261204000001.html
+ create mode 100644 data_dart/20261204/20261204000048.html
+ create mode 100644 data_dart/20261204/20261204000058.html
+ create mode 100644 data_dart/20261204/20261204000073.html
+ create mode 100644 data_dart/20261204/20261204000082.html
+ create mode 100644 data_dart/20261204/20261204000100.html
+ create mode 100644 data_dart/20261204/20261204000107.html
+ create mode 100644 data_dart/20261204/20261204000110.html
+ create mode 100644 data_dart/20261204/20261204000111.html
+ create mode 100644 data_dart/20261204/20261204000112.html
+ create mode 100644 data_dart/20261204/20261204000114.html
+ create mode 100644 data_dart/20261204/20261204000115.html
+ create mode 100644 data_dart/20261204/20261204000120.html
+ create mode 100644 data_dart/20261204/20261204000121.html
+ create mode 100644 data_dart/20261204/20261204000123.html
+ create mode 100644 data_dart/20261204/20261204000124.html
+ create mode 100644 data_dart/20261204/20261204000140.html
+ create mode 100644 data_dart/20261204/20261204000149.html
+ create mode 100644 data_dart/20261204/20261204000150.html
+ create mode 100644 data_dart/20261204/20261204000151.html
+ create mode 100644 data_dart/20261204/20261204000153.html
+ create mode 100644 data_dart/20261204/20261204000155.html
+ create mode 100644 data_dart/20261204/20261204000158.html
+ create mode 100644 data_dart/20261204/20261204000159.html
+ create mode 100644 data_dart/20261204/20261204000160.html
+ create mode 100644 data_dart/20261204/20261204000165.html
+ create mode 100644 data_dart/20261204/20261204000170.html
+ create mode 100644 data_dart/20261204/20261204000171.html
+ create mode 100644 data_dart/20261204/20261204000175.html
+ create mode 100644 data_dart/20261204/20261204000176.html
+ create mode 100644 data_dart/20261204/20261204000177.html
+ create mode 100644 data_dart/20261204/20261204000179.html
+ create mode 100644 data_dart/20261204/20261204000180.html
+ create mode 100644 data_dart/20261204/20261204000184.html
+ create mode 100644 data_dart/20261204/20261204000185.html
+ create mode 100644 data_dart/20261204/20261204000188.html
+ create mode 100644 data_dart/20261204/20261204000190.html
+ create mode 100644 data_dart/20261204/20261204000195.html
+ create mode 100644 data_dart/20261204/20261204000202.html
+ create mode 100644 data_dart/20261204/20261204000212.html
+ create mode 100644 data_dart/20261204/20261204000219.html
+ create mode 100644 data_dart/20261204/20261204000220.html
+ create mode 100644 data_dart/20261204/20261204000225.html
+ create mode 100644 data_dart/20261204/20261204000230.html
+ create mode 100644 data_dart/20261204/20261204000232.html
+ create mode 100644 data_dart/20261204/20261204000233.html
+ create mode 100644 data_dart/20261204/20261204000235.html
+ create mode 100644 data_dart/20261204/20261204000237.html
+ create mode 100644 data_dart/20261204/20261204000240.html
+ create mode 100644 data_dart/20261204/20261204000241.html
+ create mode 100644 data_dart/20261204/20261204000247.html
+ create mode 100644 data_dart/20261204/20261204000254.html
+ create mode 100644 data_dart/20261204/20261204000257.html
+ create mode 100644 data_dart/20261204/20261204000258.html
+ create mode 100644 data_dart/20261204/20261204000259.html
+ create mode 100644 data_dart/20261204/20261204000261.html
+ create mode 100644 data_dart/20261204/20261204000262.html
+ create mode 100644 data_dart/20261204/20261204000264.html
+ create mode 100644 data_dart/20261204/20261204000265.html
+ create mode 100644 data_dart/20261204/20261204000266.html
+ create mode 100644 data_dart/20261204/20261204000268.html
+ create mode 100644 data_dart/20261204/20261204000276.html
+ create mode 100644 data_dart/20261204/20261204000280.html
+ create mode 100644 data_dart/20261204/20261204000281.html
+ create mode 100644 data_dart/20261204/20261204000284.html
+ create mode 100644 data_dart/20261204/20261204000286.html
+ create mode 100644 data_dart/20261204/20261204000292.html
+ create mode 100644 data_dart/20261204/20261204000303.html
+ create mode 100644 data_dart/20261204/20261204000316.html
+ create mode 100644 data_dart/20261204/20261204800005.html
+ create mode 100644 data_dart/20261204/20261204800011.html
+ create mode 100644 data_dart/20261204/20261204800082.html
+ create mode 100644 data_dart/20261204/20261204800096.html
+ create mode 100644 data_dart/20261204/20261204800112.html
+ create mode 100644 data_dart/20261204/20261204800226.html
+ create mode 100644 data_dart/20261204/20261204800247.html
+ create mode 100644 data_dart/20261204/20261204800250.html
+ create mode 100644 data_dart/20261204/20261204800252.html
+ create mode 100644 data_dart/20261204/20261204800293.html
+ create mode 100644 data_dart/20261204/20261204800319.html
+ create mode 100644 data_dart/20261204/20261204800323.html
+ create mode 100644 data_dart/20261204/20261204800331.html
+ create mode 100644 data_dart/20261204/20261204800397.html
+ create mode 100644 data_dart/20261204/20261204800463.html
+ create mode 100644 data_dart/20261204/20261204900081.html
+ create mode 100644 data_dart/20261204/20261204900107.html
+ create mode 100644 data_dart/20261204/20261204900133.html
+ create mode 100644 data_dart/20261204/20261204900141.html
+ create mode 100644 data_dart/20261204/20261204900143.html
+ create mode 100644 data_dart/20261204/20261204900183.html
+ create mode 100644 data_dart/20261204/20261204900188.html
+ create mode 100644 data_dart/20261204/20261204900200.html
+ create mode 100644 data_dart/20261204/20261204900204.html
+ create mode 100644 data_dart/20261204/20261204900207.html
+ create mode 100644 data_dart/20261204/20261204900213.html
+ create mode 100644 data_dart/20261204/20261204900259.html
+ create mode 100644 data_dart/20261204/20261204900266.html
+ create mode 100644 data_dart/20261204/20261204900268.html
+ create mode 100644 data_dart/20261204/20261204900275.html
+ create mode 100644 data_dart/20261204/20261204900292.html
+ create mode 100644 data_dart/20261204/20261204900296.html
+ create mode 100644 data_dart/20261204/20261204900301.html
+ create mode 100644 data_dart/20261204/20261204900305.html
+ create mode 100644 data_dart/20261204/20261204900414.html
+ create mode 100644 data_dart/20261204/20261204900421.html
+ create mode 100644 data_dart/20261204/disclosures.csv
+ create mode 100644 data_dart/20261204/disclosures.json
+ create mode 100644 data_dart/dart_daily_report_20261203.html
+ create mode 100644 data_dart/dart_picks_20261203.json
+ create mode 100644 data_jp/daily_prices/jp_prices_20261204.xlsx
+ create mode 100644 data_kr/20261204/all_stocks_investor_trend.csv
+ create mode 100644 data_kr/20261204/macro_indicators.csv
+ create mode 100644 data_kr/20261204/market_cap.csv
+ create mode 100644 data_kr/20261204/market_investor_trend.csv
+ create mode 100644 data_kr/20261204/sector_investor_trend.csv
+ create mode 100644 data_kr/daily_prices/kr_prices_20261204.xlsx
+ create mode 100644 data_kr/market_funds/.sent_20261203
+ create mode 100644 data_kr/market_funds/credit_20261203.png
+ create mode 100644 data_kr/market_funds/credit_ratio_20261203.png
+ create mode 100644 data_kr/market_funds/deposit_20261203.png
+ create mode 100644 data_kr/market_funds/foreign_share_20261203.png
+ create mode 100644 data_kr/market_funds/trading_value_20261203.png
+ create mode 100644 data_kr/weekly_data/.us_close_sent_20261203
+ create mode 100644 data_kr/weekly_data/sector_daily_20261203.html
+ create mode 100644 data_kr/weekly_data/sector_daily_20261203.pdf
+ create mode 100644 data_kr/weekly_data/sector_daily_20261203_llm_us.json
+ create mode 100644 data_kr/weekly_data/sector_daily_20261204.xlsx
+ create mode 100644 data_kr/weekly_data/sector_daily_20261204_llm_kr.json
+ create mode 100644 data_krx/20261203/disclosures.json
+ create mode 100644 data_krx/krx_daily_report_20261203.html
+ create mode 100644 data_us/gainer_analysis/2026-12-04/AUGO_2026-12-04.html
+ create mode 100644 data_us/gainer_analysis/2026-12-04/GTLB_2026-12-04.html
+ create mode 100644 data_us/indicator_charts/chart_20261204_global___region.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_individual.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_lithium___resources.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_macro___safe_haven.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_sector_cyclical.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_sector_defensive.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_tech___semi___sw.png
+ create mode 100644 data_us/indicator_charts/chart_20261204_thematic.png
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\353\257\270\352\265\255_\354\247\200\354\210\230.png"
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\354\234\240\353\237\275_\354\247\200\354\210\230.png"
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\354\235\274\353\263\270_\354\204\271\355\204\260_(topix-17).png"
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\354\235\274\353\263\270_\354\247\200\354\210\230.png"
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\354\244\221\355\231\224\352\266\214_\354\247\200\354\210\230.png"
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\355\225\234\352\265\255_\354\204\271\355\204\260_(etf).png"
+ create mode 100644 "data_us/indicator_charts/chart_20261204_\355\225\234\352\265\255_\354\247\200\354\210\230.png"
+ create mode 100644 data_us/indicator_charts/heatmap_20261204.png
+ create mode 100644 data_us/indicator_charts/heatmap_20261204_cn.png
+ create mode 100644 data_us/indicator_charts/heatmap_20261204_jp.png
+ create mode 100644 data_us/indicator_charts/heatmap_20261204_kr.png
+ create mode 100644 data_us/indicator_charts/kr_flow_20261204_kosdaq.png
+ create mode 100644 data_us/indicator_charts/kr_flow_20261204_kospi.png
+ create mode 100644 data_us/new_high_global/.prices_daily_20261204.pkl
+ create mode 100644 data_us/new_high_global/new_high_daily_20261203.html
+ create mode 100644 data_us/new_high_global/new_high_daily_20261203.pdf
+ create mode 100644 data_us/new_high_global/new_high_daily_20261203_data.json
+ create mode 100644 data_us/new_high_global/new_high_daily_20261203_llm.json
+ create mode 100644 data_us/sa_transcripts/AUGO/2026-11-06_AUGO_Q3-2026_QTR.md
+ create mode 100644 data_us/sa_transcripts/AUGO/2026-11-30_AUGO_Investor-Day-2026_QTR.md
+ create mode 100644 data_us/sa_transcripts/GTLB/2026-12-01_GTLB_Q3-2027_QTR.md
+ create mode 100644 data_us/us_sector/.sent_daily_20261203
+ create mode 100644 data_us/us_sector/run.log
+ create mode 100644 data_us/us_sector/us_sector_daily_20261203.xlsx
+ create mode 100644 data_us/us_sector/us_sector_daily_20261203_llm.json
+ create mode 100644 data_us/watchlist_news/20261204.jsonl
+ create mode 100644 data_us/watchlist_news/drive/APH - Amphenol Corporation/news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/ARM - Arm Holdings plc/news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/AU - AngloGold Ashanti plc/news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/AXTI - AXT, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/AYA - Aya Gold & Silver Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/COTY - Coty Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/CRCL - Circle Internet Group, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/FIGR - Figure Technology Solutions, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/HRB - H&R Block, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/HTCMY - Hitachi Construction Machinery Co., Ltd. (TSE 6305)/news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/IONQ - IonQ, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/IOT - Samsara Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/PSTG - Everpure, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/SGHC - Super Group (SGHC) Limited/news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/TMUS - T-Mobile US, Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/drive/VIAV - Viavi Solutions Inc./news/202612.md
+ create mode 100644 data_us/watchlist_news/reports/watchlist_news_20261203_2130.html
+ create mode 100644 data_us/watchlist_news/reports/watchlist_news_20261204_0730.html
+To https://github.com/jjellee/dataScout.git
+   1ea563aebf..14f13de5eb  main -> main
+=================================================================
+ Daily Run Completed: Fri Dec  4 08:31:43 PM KST 2026
+=================================================================
+=================================================================
+ Starting Daily Run: Mon Dec  7 08:30:02 PM KST 2026
+=================================================================
+Step 1: Collecting daily market data...
+KRX 로그인 시도...
+  로그인 ID: heyork1
+KRX 로그인 완료.
+  로그인 시간: 2026-12-07 20:30:03
+  만료 시간: 2026-12-07 21:30:03
+==================================================
+ Past 6 Months Batch Data Collector
+==================================================
+Fetching trading day list from 20260610 to 20261207...
+Total trading days to check: 123 days
+
+Already collected: 122 days (Skipping)
+Remaining to collect: 1 days
+Estimated time: ~0.3 minutes
+
+[1/1] Collecting data for: 2026-12-07
+  -> SUCCESS: Collected and saved data for 2026-12-07.
+
+==================================================
+ Batch collection completed!
+==================================================
+Step 1b: Caching market cap snapshot...
+Step 2b: Generating KOSDAQ Pharmaceutical & Biotech supply/demand chart and uploading to Telegram...
+2026-12-07 20:30:58,519 - INFO - Loading environment variables from .env file...
+2026-12-07 20:30:58,519 - INFO - Using Pretendard font from: /home/inhyuk/Downloads/public/static/alternative/Pretendard-Regular.ttf
+2026-12-07 20:30:58,520 - INFO - Using latest data date: 20261207
+KRX 로그인 시도...
+  로그인 ID: heyork1
+KRX 로그인 완료.
+  로그인 시간: 2026-12-07 20:30:59
+  만료 시간: 2026-12-07 21:30:59
+2026-12-07 20:31:00,389 - INFO - Combined bio tickers count: 140 (2066: 130, 2217: 26)
+2026-12-07 20:31:00,389 - INFO - Processing data over 120 trading days...
+2026-12-07 20:31:01,822 - INFO - Chart saved successfully: /home/inhyuk/projects/dataScout/data_kr/kosdaq_bio_supply_demand.png
+2026-12-07 20:31:01,822 - INFO - Uploading chart to Telegram (Test Mode: False)...
+2026-12-07 20:31:05,087 - INFO - Chart successfully uploaded to Telegram chat: -1003877753638 ✅
+Step 3: Running stock supply-demand screener...
+2026-12-07 20:31:05,374 - INFO - Loading environment variables from .env file...
+2026-12-07 20:31:05,376 - INFO - Screening stocks for date: 2026-12-07 (Lookback: ['20261201', '20261202', '20261203', '20261204', '20261207'])
+2026-12-07 20:31:05,639 - INFO - Running Rule 1: Dual Heavy Buying...
+2026-12-07 20:31:05,640 - INFO - Running Rule 2: Pension Fund Accumulation...
+2026-12-07 20:31:05,652 - INFO - Running Rule 3: Trust Fund Accumulation...
+2026-12-07 20:31:05,662 - INFO - Running Rule 4: Retail Hand-off...
+2026-12-07 20:31:05,693 - INFO - Running Rule 5: All-Time High Breakout (ATH)...
+2026-12-07 20:31:07,848 - ERROR - Error executing Rule 5: cannot reindex on an axis with duplicate labels
+2026-12-07 20:31:07,848 - INFO - Running Rule 6: Oversold Dip-Buying Inflow...
+
+==================================================
+ SCREENING REPORT 
+==================================================
+📋 *[2026-12-07] 수급 우량주 포커스 스크리닝*
+=============================
+🔥 *1. 외인/기관 쌍끌이 파워 수급 (거래대금 대비 20%+, 거래대금 30억+, 가격 >= SMA20)*
+  • *하이트진로 (000080)*
+    비중: *73.1%* (순매수 +26.9억 / 거래대금 36.8억)
+    수급: 외인 +14.2억, 기관 +12.7억
+  • *HMM (011200)*
+    비중: *65.8%* (순매수 +360.1억 / 거래대금 547.5억)
+    수급: 외인 +310.0억, 기관 +50.2억
+  • *빙그레 (005180)*
+    비중: *54.7%* (순매수 +17.1억 / 거래대금 31.2억)
+    수급: 외인 +5.8억, 기관 +11.2억
+  • *IPARK현대산업개발 (294870)*
+    비중: *53.3%* (순매수 +20.1억 / 거래대금 37.8억)
+    수급: 외인 +16.4억, 기관 +3.7억
+  • *포스코인터내셔널 (047050)*
+    비중: *52.3%* (순매수 +99.6억 / 거래대금 190.3억)
+    수급: 외인 +84.4억, 기관 +15.2억
+  • *이마트 (139480)*
+    비중: *48.8%* (순매수 +54.5억 / 거래대금 111.5억)
+    수급: 외인 +30.1억, 기관 +24.4억
+  • *CJ CGV (079160)*
+    비중: *48.3%* (순매수 +19.9억 / 거래대금 41.1억)
+    수급: 외인 +14.7억, 기관 +5.2억
+  • *LG생활건강 (051900)*
+    비중: *44.3%* (순매수 +37.4억 / 거래대금 84.5억)
+    수급: 외인 +26.3억, 기관 +11.1억
+  • *카카오페이 (377300)*
+    비중: *44.2%* (순매수 +20.5억 / 거래대금 46.3억)
+    수급: 외인 +18.7억, 기관 +1.8억
+  • *HS효성첨단소재 (298050)*
+    비중: *40.9%* (순매수 +15.5억 / 거래대금 37.8억)
+    수급: 외인 +11.1억, 기관 +4.3억
+
+🎖️ *2. 연기금 5일 연속 매집 상위*
+  • *삼성전자 (005930)*
+    5일 누적: *+4313.5억* (오늘 +31.9억)
+  • *엘에스일렉트릭 (010120)*
+    5일 누적: *+876.9억* (오늘 +56.6억)
+  • *삼성물산 (028260)*
+    5일 누적: *+615.2억* (오늘 +29.1억)
+  • *미래에셋증권 (006800)*
+    5일 누적: *+586.8억* (오늘 +63.1억)
+  • *SK텔레콤 (017670)*
+    5일 누적: *+461.1억* (오늘 +68.3억)
+  • *GS (078930)*
+    5일 누적: *+441.7억* (오늘 +98.7억)
+  • *LG전자 (066570)*
+    5일 누적: *+393.8억* (오늘 +49.1억)
+  • *LG씨엔에스 (064400)*
+    5일 누적: *+380.5억* (오늘 +106.7억)
+  • *이수페타시스 (007660)*
+    5일 누적: *+331.5억* (오늘 +7.9억)
+  • *한화시스템 (272210)*
+    5일 누적: *+304.8억* (오늘 +41.5억)
+
+🚀 *3. 투신 5일 연속 매집 상위*
+  • *효성중공업 (298040)*
+    5일 누적: *+339.8억* (오늘 +24.8억)
+  • *HD현대일렉트릭 (267260)*
+    5일 누적: *+296.1억* (오늘 +33.0억)
+  • *LS (006260)*
+    5일 누적: *+255.4억* (오늘 +70.4억)
+  • *대덕전자 (353200)*
+    5일 누적: *+208.5억* (오늘 +2.2억)
+  • *HD현대 (267250)*
+    5일 누적: *+197.2억* (오늘 +153.6억)
+  • *일진전기 (103590)*
+    5일 누적: *+143.2억* (오늘 +2.0억)
+  • *GS건설 (006360)*
+    5일 누적: *+109.1억* (오늘 +3.7억)
+  • *에이치브이엠 (295310)*
+    5일 누적: *+83.2억* (오늘 +14.4억)
+  • *현대오토에버 (307950)*
+    5일 누적: *+78.0억* (오늘 +1.4억)
+  • *롯데에너지머티리얼즈 (020150)*
+    5일 누적: *+71.4억* (오늘 +12.2억)
+
+💎 *4. 개인 5일 연속 매도 & 외인+기관 매집 상위*
+  • *LIG디펜스앤에어로스페이스 (079550)*
+    외인/기관 누적: *+1125.3억* (개인 분산: -1119.5억)
+  • *삼성에스디에스 (018260)*
+    외인/기관 누적: *+868.0억* (개인 분산: -924.0억)
+  • *HMM (011200)*
+    외인/기관 누적: *+646.4억* (개인 분산: -646.0억)
+  • *GS건설 (006360)*
+    외인/기관 누적: *+487.6억* (개인 분산: -477.3억)
+  • *한화시스템 (272210)*
+    외인/기관 누적: *+294.2억* (개인 분산: -283.9억)
+  • *LS (006260)*
+    외인/기관 누적: *+270.0억* (개인 분산: -283.0억)
+  • *포스코인터내셔널 (047050)*
+    외인/기관 누적: *+264.9억* (개인 분산: -253.7억)
+  • *한화에어로스페이스 (012450)*
+    외인/기관 누적: *+259.8억* (개인 분산: -255.1억)
+  • *한온시스템 (018880)*
+    외인/기관 누적: *+186.6억* (개인 분산: -187.8억)
+  • *한올바이오파마 (009420)*
+    외인/기관 누적: *+165.4억* (개인 분산: -161.5억)
+
+
+📉 *6. 낙폭과대 저가 매수 유입 (등락률 -5% 이하, 거래대금 20억+, 외인/기관 5억+)*
+  • *디케이티 (290550)*
+    종가: *28,900원* (-6.77% / 거래대금 190.0억)
+    수급: *+22.0억* (외인 +38.3억, 기관 -16.4억)
+  • *래블업 (0147B0)*
+    종가: *11,050원* (-6.91% / 거래대금 76.1억)
+    수급: *+15.2억* (외인 +11.7억, 기관 +3.5억)
+  • *매드업 (0039P0)*
+    종가: *8,930원* (-7.75% / 거래대금 58.8억)
+    수급: *+5.7억* (외인 +5.5억, 기관 +0.2억)
+  • *미래에셋벤처투자 (100790)*
+    종가: *18,290원* (-6.40% / 거래대금 248.1억)
+    수급: *+5.6억* (외인 +10.5억, 기관 -4.9억)
+=============================
+==================================================
+
+2026-12-07 20:31:07,850 - INFO - Running in PRODUCTION mode. Sending to chat: -1003877753638
+2026-12-07 20:31:07,850 - INFO - Sending screening report to Telegram...
+2026-12-07 20:31:09,094 - INFO - Telegram screening report sent successfully!
+Step 5: Checking for Japan export data updates (16 HS codes)...
+2026-12-07 20:31:09,562 - INFO - Initializing session...
+2026-12-07 20:31:09,741 - INFO - Fetching 2 months × 2 batches = 4 requests...
+  [1/4] 2026-11 batch 1... no data
+  [2/4] 2026-11 batch 2... no data
+  [3/4] 2026-12 batch 1... no data
+  [4/4] 2026-12 batch 2...2026-12-07 20:31:11,461 - INFO - No data for 2 consecutive months. Stopping.
+2026-12-07 20:31:11,461 - INFO - No updates found. Skipping chart generation.
+2026-12-07 20:31:11,461 - INFO - Done.
+ no data
+Step 6: Committing and pushing to GitHub...
