@@ -23528,3 +23528,37 @@
 2026-12-09 08:50:05,242 - INFO - 워치리스트 트랙: 신규 전문 관문 13 → 0종목
 2026-12-09 08:50:05,242 - INFO - 최종 선정: 0종목 (워치리스트 0 + 전체시장 0)
 2026-12-09 08:50:05,242 - INFO - 조건을 만족하는 종목이 없습니다. 종료합니다.
+2026-12-10 08:50:04,744 - INFO - Nasdaq 스크리너 수신: 7329종목
+2026-12-10 08:50:05,252 - INFO - 1차(상승률·시총·거래대금) 통과: 54종목
+2026-12-10 08:50:06,879 - INFO - 2차(거래량 급증 2.0배↑) 통과: 16종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-10 08:50:06,950 - INFO - 전체시장 트랙: 신규 전문 관문 16 → 1종목 (APP[stockanalysis 2026-12-08])
+2026-12-10 08:50:07,803 - INFO - 3차(펀더멘털) 통과: 1종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-10 08:50:09,384 - INFO - 워치리스트 트랙: 신규 전문 관문 39 → 2종목 (APP[stockanalysis 2026-12-08], SNPS[stockanalysis 2026-12-08])
+2026-12-10 08:50:10,143 - INFO - 워치리스트 트랙: 2종목 (APP +11.3%, SNPS +5.1%)
+2026-12-10 08:50:13,017 - INFO - 최종 선정: 2종목 (워치리스트 2 + 전체시장 0)
+
+선정 종목
+  ★WL APP    + 11.31%  vol× 2.4   $143.48B  score=0.650  매출 YoY +55.5%, QoQ +13.6%, 영업이익률 78.2%
+  ★WL SNPS   +  5.09%  vol× 1.6    $80.53B  score=0.630  매출 YoY +42.4%, QoQ +8.8%, 영업이익률 14.5%
+
+2026-12-10 08:50:13,017 - INFO - 텔레그램 발송 대상: sa-transcripts 채널
+2026-12-10 08:50:14,006 - INFO - [1/2] APP 분석 시작
+2026-12-10 08:51:02,382 - INFO - APP: transcript 2건 확보 — 2026-12-08 55th Annual Nasdaq London Investor Conference, 2026-12-01 30th Annual UBS Global Technology and AI Conf
+2026-12-10 08:51:02,383 - INFO - APP: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-10 08:51:08,105 - WARNING - Antigravity CLI failed rc=1 gemini-4-neon-high: authentication failed or timed out
+2026-12-10 08:51:08,105 - WARNING - Antigravity CLI failed; falling back to Claude CLI.
+2026-12-10 08:53:21,046 - INFO - Claude CLI response generated (subscription, haiku).
+2026-12-10 08:53:21,062 - INFO - APP: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-10/APP_2026-12-10.html
+2026-12-10 08:53:21,062 - INFO - [2/2] SNPS 분석 시작
+2026-12-10 08:54:00,170 - INFO - SNPS: transcript 2건 확보 — 2026-12-08 Q4 2026 Transcript, 2026-09-30 Investor Day 2026 Transcript
+2026-12-10 08:54:00,172 - INFO - SNPS: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-10 08:54:00,623 - WARNING - Antigravity CLI failed rc=1 gemini-4-neon-high: authentication failed or timed out
+2026-12-10 08:54:00,623 - WARNING - Antigravity CLI failed; falling back to Claude CLI.
+2026-12-10 08:55:27,911 - INFO - Claude CLI response generated (subscription, haiku).
+2026-12-10 08:55:27,917 - INFO - SNPS: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-10/SNPS_2026-12-10.html
+2026-12-10 08:55:27,917 - INFO - 발송 보류 2종목(판정 미달): APP(보통), SNPS(보통)
+2026-12-10 08:55:29,852 - INFO - 완료: 2종목 리포트 생성 · 텔레그램 발송
