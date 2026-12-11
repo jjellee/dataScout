@@ -23562,3 +23562,38 @@
 2026-12-10 08:55:27,917 - INFO - SNPS: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-10/SNPS_2026-12-10.html
 2026-12-10 08:55:27,917 - INFO - 발송 보류 2종목(판정 미달): APP(보통), SNPS(보통)
 2026-12-10 08:55:29,852 - INFO - 완료: 2종목 리포트 생성 · 텔레그램 발송
+2026-12-11 08:50:03,980 - INFO - Nasdaq 스크리너 수신: 7331종목
+2026-12-11 08:50:04,490 - INFO - 1차(상승률·시총·거래대금) 통과: 83종목
+2026-12-11 08:50:07,032 - INFO - 2차(거래량 급증 2.0배↑) 통과: 13종목
+2026-12-11 08:50:07,040 - INFO - 쿨다운(7일)으로 1종목 제외
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-11 08:50:07,092 - INFO - 전체시장 트랙: 신규 전문 관문 12 → 1종목 (NU[stockanalysis 2026-12-08])
+2026-12-11 08:50:07,895 - INFO - 3차(펀더멘털) 통과: 1종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-11 08:50:09,205 - INFO - 워치리스트 트랙: 신규 전문 관문 73 → 2종목 (NU[stockanalysis 2026-12-08], LULU[stockanalysis 2026-12-08])
+2026-12-11 08:50:09,974 - INFO - 워치리스트 트랙: 2종목 (NU +8.5%, LULU +3.7%)
+2026-12-11 08:50:12,428 - INFO - 최종 선정: 2종목 (워치리스트 2 + 전체시장 0)
+
+선정 종목
+  ★WL NU     +  8.49%  vol× 2.0    $63.27B  score=0.442  매출 YoY +47.7%, QoQ +6.9%, TTM FCF 적자
+  ★WL LULU   +  3.70%  vol× 4.6    $10.25B  score=0.493  매출 YoY -4.3%, 영업이익률 18.8%, TTM FCF 흑자
+
+2026-12-11 08:50:12,429 - INFO - 텔레그램 발송 대상: sa-transcripts 채널
+2026-12-11 08:50:13,410 - INFO - [1/2] NU 분석 시작
+2026-12-11 08:52:52,228 - INFO - NU: transcript 2건 확보 — 2026-12-08 Investor Day 2026 Transcript, 2026-11-12 Q3 2026 Transcript
+2026-12-11 08:52:52,229 - INFO - NU: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-11 08:52:52,824 - WARNING - Antigravity CLI failed rc=1 gemini-4-neon-high: authentication failed or timed out
+2026-12-11 08:52:52,824 - WARNING - Antigravity CLI failed; falling back to Claude CLI.
+2026-12-11 08:54:12,475 - INFO - Claude CLI response generated (subscription, haiku).
+2026-12-11 08:54:12,498 - INFO - NU: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-11/NU_2026-12-11.html
+2026-12-11 08:54:12,499 - INFO - [2/2] LULU 분석 시작
+2026-12-11 08:56:57,320 - INFO - LULU: transcript 2건 확보 — 2026-12-08 Q3 2027 Transcript, 2026-09-03 Q2 2027 Transcript
+2026-12-11 08:56:57,320 - INFO - LULU: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-11 08:56:57,799 - WARNING - Antigravity CLI failed rc=1 gemini-4-neon-high: authentication failed or timed out
+2026-12-11 08:56:57,799 - WARNING - Antigravity CLI failed; falling back to Claude CLI.
+2026-12-11 08:57:31,276 - INFO - Claude CLI response generated (subscription, haiku).
+2026-12-11 08:57:31,281 - INFO - LULU: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-11/LULU_2026-12-11.html
+2026-12-11 08:57:31,281 - INFO - 발송 보류 2종목(판정 미달): NU(보통), LULU(관망)
+2026-12-11 08:57:33,245 - INFO - 완료: 2종목 리포트 생성 · 텔레그램 발송
