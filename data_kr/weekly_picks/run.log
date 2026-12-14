@@ -301,3 +301,40 @@ If you want or need to use an HTML parser on this document, you can make this wa
 2026-12-09 09:30:01,720 INFO 실행 조건: False (오늘은 거래일)
 2026-12-10 09:30:01,587 INFO 실행 조건: False (오늘은 거래일)
 2026-12-11 09:30:01,879 INFO 실행 조건: False (오늘은 거래일)
+2026-12-12 09:30:01,417 INFO 실행 조건: True (주간 마지막 거래일 다음 휴장일)
+2026-12-12 09:30:02,593 INFO 테마 미분류 1종목 분류
+2026-12-12 09:30:03,208 WARNING Antigravity CLI failed rc=1 gemini-4-neon-high: authentication failed or timed out
+2026-12-12 09:30:03,208 WARNING Antigravity CLI failed; falling back to Claude CLI.
+2026-12-12 09:30:04,625 WARNING Claude CLI failed rc=1: 
+2026-12-12 09:30:04,625 INFO 테마 분류 1/1 배치 (0종목)
+2026-12-12 09:30:04,626 INFO 누락 1종목 재분류
+2026-12-12 09:30:05,125 WARNING Antigravity CLI failed rc=1 gemini-4-neon-high: authentication failed or timed out
+2026-12-12 09:30:05,125 WARNING Antigravity CLI failed; falling back to Claude CLI.
+2026-12-12 09:30:06,455 WARNING Claude CLI failed rc=1: 
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/weekly_picks_report.py", line 475, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/weekly_picks_report.py", line 436, in main
+    earn = wmr.load_earnings(w0, w1)
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in load_earnings
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 7207, in sort_values
+    indexer = nargsort(
+        k, kind=kind, ascending=ascending, na_position=na_position, key=key
+    )
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 401, in nargsort
+    items = ensure_key_mapped(items, key)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 569, in ensure_key_mapped
+    result = key(values.copy())
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in <lambda>
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+                                                                         ~~~~~^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 1719, in abs
+    res_mgr = self._mgr.apply(np.abs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 361, in apply
+    applied = b.apply(f, **kwargs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 395, in apply
+    result = func(self.values, **kwargs)
+TypeError: bad operand type for abs(): 'NoneType'
