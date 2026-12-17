@@ -23648,3 +23648,37 @@
 2026-12-16 08:50:07,449 - INFO - 워치리스트 트랙: 신규 전문 관문 18 → 0종목
 2026-12-16 08:50:07,449 - INFO - 최종 선정: 0종목 (워치리스트 0 + 전체시장 0)
 2026-12-16 08:50:07,449 - INFO - 조건을 만족하는 종목이 없습니다. 종료합니다.
+2026-12-17 08:50:12,175 - INFO - Nasdaq 스크리너 수신: 7350종목
+2026-12-17 08:50:12,763 - INFO - 1차(상승률·시총·거래대금) 통과: 25종목
+2026-12-17 08:50:14,120 - INFO - 2차(거래량 급증 2.0배↑) 통과: 4종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-17 08:50:14,149 - INFO - 전체시장 트랙: 신규 전문 관문 4 → 1종목 (ORCL[stockanalysis 2026-12-14])
+2026-12-17 08:50:15,019 - INFO - 3차(펀더멘털) 통과: 1종목
+/home/inhyuk/projects/dataScout/us_gainer_analyzer.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+2026-12-17 08:50:15,996 - INFO - 워치리스트 트랙: 신규 전문 관문 29 → 2종목 (ORCL[stockanalysis 2026-12-14], QNT[stockanalysis 2026-12-10])
+2026-12-17 08:50:16,814 - INFO - 워치리스트 트랙: 2종목 (ORCL +9.9%, QNT +7.0%)
+2026-12-17 08:50:19,023 - INFO - 최종 선정: 2종목 (워치리스트 2 + 전체시장 0)
+
+선정 종목
+  ★WL ORCL   +  9.89%  vol× 3.1   $327.64B  score=0.657  매출 YoY +29.6%, QoQ +0.8%, 영업이익률 35.3%
+  ★WL QNT    +  6.99%  vol× 1.2    $14.44B  score=0.442  매출 YoY +233.3%, QoQ +13.2%, 영업적자(-1467.6%)
+
+2026-12-17 08:50:19,023 - INFO - 텔레그램 발송 대상: sa-transcripts 채널
+2026-12-17 08:50:20,221 - INFO - [1/2] ORCL 분석 시작
+2026-12-17 08:51:00,826 - INFO - ORCL: transcript 2건 확보 — 2026-12-14 Q2 2027 Transcript, 2026-10-28 Investor Day 2026 Transcript
+2026-12-17 08:51:00,835 - INFO - ORCL: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-17 08:51:05,971 - WARNING - Antigravity CLI failed rc=3 gemini-4-neon-high: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 70h31m3s.
+2026-12-17 08:51:06,085 - WARNING - Antigravity CLI failed; falling back to Codex CLI (gpt-6.2-sol).
+2026-12-17 08:52:39,378 - INFO - OpenAI Codex CLI response generated (subscription, gpt-6.2-sol, medium).
+2026-12-17 08:52:39,401 - INFO - ORCL: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-17/ORCL_2026-12-17.html
+2026-12-17 08:52:39,401 - INFO - [2/2] QNT 분석 시작
+2026-12-17 08:52:51,695 - INFO - QNT: transcript 2건 확보 — 2026-12-10 Investor update Transcript, 2026-12-02 30th Annual UBS Global Technology and AI Conf
+2026-12-17 08:52:51,696 - INFO - QNT: LLM 분석 요청 [claude-cli claude-opus-5-5] (SEC 40,000자 + transcript 30,000자)
+2026-12-17 08:52:56,672 - WARNING - Antigravity CLI failed rc=3 gemini-4-neon-high: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 70h29m13s.
+2026-12-17 08:52:56,783 - WARNING - Antigravity CLI failed; falling back to Codex CLI (gpt-6.2-sol).
+2026-12-17 08:54:02,482 - INFO - OpenAI Codex CLI response generated (subscription, gpt-6.2-sol, medium).
+2026-12-17 08:54:02,486 - INFO - QNT: HTML 저장 /home/inhyuk/projects/dataScout/data_us/gainer_analysis/2026-12-17/QNT_2026-12-17.html
+2026-12-17 08:54:02,486 - INFO - 발송 보류 2종목(판정 미달): ORCL(관망), QNT(관망)
+2026-12-17 08:54:04,571 - INFO - 완료: 2종목 리포트 생성 · 텔레그램 발송
