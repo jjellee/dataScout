@@ -155,3 +155,36 @@ Traceback (most recent call last):
   File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 395, in apply
     result = func(self.values, **kwargs)
 TypeError: bad operand type for abs(): 'NoneType'
+2026-12-19 07:00:01,901 INFO 주간회의 자료: 회의일 2026-12-21, 리뷰 2026-12-14~2026-12-20
+2026-12-19 07:00:03,644 INFO 테마 미분류 2종목 분류
+2026-12-19 07:00:07,606 WARNING Antigravity CLI failed rc=3 gemini-4-neon-high: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 24h22m1s.
+2026-12-19 07:00:07,720 WARNING Antigravity CLI failed; falling back to Codex CLI (gpt-6.2-sol).
+2026-12-19 07:00:11,278 INFO OpenAI Codex CLI response generated (subscription, gpt-6.2-sol, medium).
+2026-12-19 07:00:11,279 INFO 테마 분류 1/1 배치 (2종목)
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 851, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 815, in main
+    earn = load_earnings(w0, w1)
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in load_earnings
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 7207, in sort_values
+    indexer = nargsort(
+        k, kind=kind, ascending=ascending, na_position=na_position, key=key
+    )
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 401, in nargsort
+    items = ensure_key_mapped(items, key)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/sorting.py", line 569, in ensure_key_mapped
+    result = key(values.copy())
+  File "/home/inhyuk/projects/dataScout/weekly_meeting_report.py", line 310, in <lambda>
+    return df.sort_values("영업이익(억)", ascending=False, key=lambda s: s.abs()) if len(df) else df
+                                                                         ~~~~~^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 1719, in abs
+    res_mgr = self._mgr.apply(np.abs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 361, in apply
+    applied = b.apply(f, **kwargs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 395, in apply
+    result = func(self.values, **kwargs)
+TypeError: bad operand type for abs(): 'NoneType'
