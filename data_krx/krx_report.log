@@ -1090,3 +1090,37 @@
 2026-12-23 22:03:20,110 - INFO - 20261223: 원문 다운로드 완료 — 성공 208 / 미확보 338
 2026-12-23 22:03:20,473 - INFO - HTML 생성: /home/inhyuk/projects/dataScout/data_krx/krx_daily_report_20261223.html (611KB, 546건)
 2026-12-23 22:03:23,636 - INFO - Telegram upload OK
+2026-12-24 22:00:02,401 - INFO - 2026-12-24: 전체 565건 / 6페이지 수집 시작
+2026-12-24 22:00:04,713 - INFO - 2026-12-24: 565건 수집 (공시 총계 565)
+2026-12-24 22:00:04,727 - INFO - 20261224: 원문 565건 다운로드 예정 (이미 저장 0건)
+2026-12-24 22:00:51,980 - INFO -   원문 100/565 (성공 100 ㆍ 본문없음·실패 0)
+2026-12-24 22:01:42,256 - INFO -   원문 200/565 (성공 200 ㆍ 본문없음·실패 0)
+2026-12-24 22:02:15,022 - INFO -   원문 300/565 (성공 208 ㆍ 본문없음·실패 92)
+2026-12-24 22:02:47,085 - INFO -   원문 400/565 (성공 208 ㆍ 본문없음·실패 192)
+2026-12-24 22:03:20,679 - INFO -   원문 500/565 (성공 208 ㆍ 본문없음·실패 292)
+2026-12-24 22:03:41,161 - INFO -   원문 565/565 (성공 208 ㆍ 본문없음·실패 357)
+2026-12-24 22:03:41,412 - INFO - 20261224: 원문 다운로드 완료 — 성공 208 / 미확보 357
+2026-12-24 22:03:41,699 - INFO - HTML 생성: /home/inhyuk/projects/dataScout/data_krx/krx_daily_report_20261224.html (629KB, 565건)
+2026-12-24 22:03:44,478 - INFO - Telegram upload OK
+2026-12-25 22:00:01,715 - WARNING - KIND HTTP 403 (재시도 1/3)
+2026-12-25 22:00:03,753 - WARNING - KIND HTTP 403 (재시도 2/3)
+2026-12-25 22:00:07,797 - WARNING - KIND HTTP 403 (재시도 3/3)
+2026-12-25 22:00:13,798 - ERROR - 2026-12-25 1페이지 수집 실패 — 중단
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 881, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 876, in main
+    make_report(args.date, fetch=not args.no_fetch, send=not args.no_send,
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                test=args.test, docs=not args.no_docs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 735, in make_report
+    items = fetch_day(date_str) if fetch else load_day(date_str)
+            ~~~~~~~~~^^^^^^^^^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 167, in fetch_day
+    logger.info(f"{sel}: {len(items):,}건 수집 (공시 총계 {total:,})")
+                                                          ^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+2026-12-26 09:10:02,593 - INFO - 주간 HTML 생성: /home/inhyuk/projects/dataScout/data_krx/krx_weekly_report_20261226.html (1190KB, 298건)
+2026-12-26 09:10:05,992 - INFO - Telegram upload OK
