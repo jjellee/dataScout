@@ -1124,3 +1124,23 @@ Traceback (most recent call last):
 TypeError: unsupported format string passed to NoneType.__format__
 2026-12-26 09:10:02,593 - INFO - 주간 HTML 생성: /home/inhyuk/projects/dataScout/data_krx/krx_weekly_report_20261226.html (1190KB, 298건)
 2026-12-26 09:10:05,992 - INFO - Telegram upload OK
+2026-12-28 22:00:01,869 - WARNING - KIND HTTP 403 (재시도 1/3)
+2026-12-28 22:00:03,907 - WARNING - KIND HTTP 403 (재시도 2/3)
+2026-12-28 22:00:07,932 - WARNING - KIND HTTP 403 (재시도 3/3)
+2026-12-28 22:00:13,933 - ERROR - 2026-12-28 1페이지 수집 실패 — 중단
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 881, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 876, in main
+    make_report(args.date, fetch=not args.no_fetch, send=not args.no_send,
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                test=args.test, docs=not args.no_docs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 735, in make_report
+    items = fetch_day(date_str) if fetch else load_day(date_str)
+            ~~~~~~~~~^^^^^^^^^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 167, in fetch_day
+    logger.info(f"{sel}: {len(items):,}건 수집 (공시 총계 {total:,})")
+                                                          ^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
