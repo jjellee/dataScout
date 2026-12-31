@@ -1164,3 +1164,23 @@ Traceback (most recent call last):
     logger.info(f"{sel}: {len(items):,}건 수집 (공시 총계 {total:,})")
                                                           ^^^^^^^^^
 TypeError: unsupported format string passed to NoneType.__format__
+2026-12-30 22:00:01,506 - WARNING - KIND HTTP 403 (재시도 1/3)
+2026-12-30 22:00:03,534 - WARNING - KIND HTTP 403 (재시도 2/3)
+2026-12-30 22:00:07,573 - WARNING - KIND HTTP 403 (재시도 3/3)
+2026-12-30 22:00:13,574 - ERROR - 2026-12-30 1페이지 수집 실패 — 중단
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 881, in <module>
+    main()
+    ~~~~^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 876, in main
+    make_report(args.date, fetch=not args.no_fetch, send=not args.no_send,
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                test=args.test, docs=not args.no_docs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 735, in make_report
+    items = fetch_day(date_str) if fetch else load_day(date_str)
+            ~~~~~~~~~^^^^^^^^^^
+  File "/home/inhyuk/projects/dataScout/krx_disclosure_report.py", line 167, in fetch_day
+    logger.info(f"{sel}: {len(items):,}건 수집 (공시 총계 {total:,})")
+                                                          ^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__

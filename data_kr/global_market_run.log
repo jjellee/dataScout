@@ -14834,3 +14834,194 @@ Error occurred in get_market_ticker_and_name: Expecting value: line 1 column 1 (
 2026-12-30 16:00:03,539 - INFO - Expecting value: line 1 column 1 (char 0)
 2026-12-30 16:00:03,541 - ERROR - Failed to fetch KR stock list: 'Industry'
 2026-12-30 16:00:03,541 - ERROR - Failed to load stock list metadata. Exiting.
+KRX 로그인 실패: KRX_ID 또는 KRX_PW 환경 변수가 설정되지 않았습니다.
+2026-12-31 16:00:02,571 - INFO - Loading environment variables from .env file...
+2026-12-31 16:00:02,573 - INFO - ==================================================
+2026-12-31 16:00:02,573 - INFO -  Starting Daily KR Market Monitor (Test: False)
+2026-12-31 16:00:02,573 - INFO - ==================================================
+KRX 로그인 시도...
+  로그인 ID: heyork1
+2026-12-31 16:00:02,700 - ERROR - KR holiday check error: Expecting value: line 1 column 1 (char 0)
+2026-12-31 16:00:02,701 - INFO - Processing trading date: 2026-12-31
+2026-12-31 16:00:02,701 - INFO - Fetching KR stock list with WICS industry classification from WiseIndex...
+2026-12-31 16:00:02,803 - WARNING - Failed to fetch WICS sector G1010: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,812 - WARNING - Failed to fetch WICS sector G1510: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,822 - WARNING - Failed to fetch WICS sector G2010: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,835 - WARNING - Failed to fetch WICS sector G2020: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,845 - WARNING - Failed to fetch WICS sector G2030: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,851 - WARNING - Failed to fetch WICS sector G2510: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,857 - WARNING - Failed to fetch WICS sector G2520: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,866 - WARNING - Failed to fetch WICS sector G2530: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,871 - WARNING - Failed to fetch WICS sector G2550: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,877 - WARNING - Failed to fetch WICS sector G2560: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,884 - WARNING - Failed to fetch WICS sector G3010: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,893 - WARNING - Failed to fetch WICS sector G3020: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,906 - WARNING - Failed to fetch WICS sector G3030: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,913 - WARNING - Failed to fetch WICS sector G3510: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,922 - WARNING - Failed to fetch WICS sector G3520: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,941 - WARNING - Failed to fetch WICS sector G4010: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,949 - WARNING - Failed to fetch WICS sector G4020: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,960 - WARNING - Failed to fetch WICS sector G4030: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,966 - WARNING - Failed to fetch WICS sector G4040: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,975 - WARNING - Failed to fetch WICS sector G4050: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,983 - WARNING - Failed to fetch WICS sector G4510: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,991 - WARNING - Failed to fetch WICS sector G4520: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:02,999 - WARNING - Failed to fetch WICS sector G4530: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:03,007 - WARNING - Failed to fetch WICS sector G4535: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:03,015 - WARNING - Failed to fetch WICS sector G4540: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:03,024 - WARNING - Failed to fetch WICS sector G5010: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:03,031 - WARNING - Failed to fetch WICS sector G5020: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:03,038 - WARNING - Failed to fetch WICS sector G5510: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 16:00:03,038 - ERROR - WICS API returned no data even with date search. Falling back to pykrx ticker list.
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/util.py", line 10, in wrapper
+    return func(*args, **kwargs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/krx/market/wrap.py", line 367, in get_market_ticker_and_name
+    df = 전종목시세().fetch(date, market2code[market])
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/krx/market/core.py", line 155, in fetch
+    result = self.read(mktId=mktId, trdDd=trdDd)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/krx/krxio.py", line 58, in read
+    resp = super().read(**params)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/webio.py", line 71, in read
+    krxs = get_session()
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/webio.py", line 25, in get_session
+    return get_auth_session()
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 222, in get_auth_session
+    _auth_session = build_krx_session(login_id, login_pw)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 192, in build_krx_session
+    success = krxs.refresh(login_id, login_pw)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 53, in refresh
+    success = login_krx(login_id, login_pw, self.session)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 153, in login_krx
+    data = resp.json()
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/logging/__init__.py", line 1150, in emit
+    msg = self.format(record)
+  File "/usr/lib/python3.13/logging/__init__.py", line 998, in format
+    return fmt.format(record)
+           ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.13/logging/__init__.py", line 711, in format
+    record.message = record.getMessage()
+                     ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/logging/__init__.py", line 400, in getMessage
+    msg = msg % self.args
+          ~~~~^~~~~~~~~~~
+TypeError: not all arguments converted during string formatting
+Call stack:
+  File "/home/inhyuk/projects/dataScout/global_market_monitor.py", line 904, in <module>
+    main()
+  File "/home/inhyuk/projects/dataScout/global_market_monitor.py", line 652, in main
+    df_list = get_kr_stock_list(trade_date=expected_date)
+  File "/home/inhyuk/projects/dataScout/global_market_monitor.py", line 342, in get_kr_stock_list
+    tickers = pykrx_stock.get_market_ticker_list(date_str, market=mkt)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/stock/stock_api.py", line 85, in get_market_ticker_list
+    s = krx.get_market_ticker_and_name(date, market)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/util.py", line 19, in wrapper
+    logging.info(args, kwargs)
+Message: ('20261231', 'KOSPI')
+Arguments: ({},)
+KRX 로그인 시도...
+  로그인 ID: heyork1
+Error occurred in get_market_ticker_and_name: Expecting value: line 1 column 1 (char 0)
+2026-12-31 16:00:03,139 - INFO - Expecting value: line 1 column 1 (char 0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/util.py", line 10, in wrapper
+    return func(*args, **kwargs)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/krx/market/wrap.py", line 367, in get_market_ticker_and_name
+    df = 전종목시세().fetch(date, market2code[market])
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/krx/market/core.py", line 155, in fetch
+    result = self.read(mktId=mktId, trdDd=trdDd)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/krx/krxio.py", line 58, in read
+    resp = super().read(**params)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/webio.py", line 71, in read
+    krxs = get_session()
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/webio.py", line 25, in get_session
+    return get_auth_session()
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 222, in get_auth_session
+    _auth_session = build_krx_session(login_id, login_pw)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 192, in build_krx_session
+    success = krxs.refresh(login_id, login_pw)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 53, in refresh
+    success = login_krx(login_id, login_pw, self.session)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/auth.py", line 153, in login_krx
+    data = resp.json()
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/logging/__init__.py", line 1150, in emit
+    msg = self.format(record)
+  File "/usr/lib/python3.13/logging/__init__.py", line 998, in format
+    return fmt.format(record)
+           ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.13/logging/__init__.py", line 711, in format
+    record.message = record.getMessage()
+                     ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/logging/__init__.py", line 400, in getMessage
+    msg = msg % self.args
+          ~~~~^~~~~~~~~~~
+TypeError: not all arguments converted during string formatting
+Call stack:
+  File "/home/inhyuk/projects/dataScout/global_market_monitor.py", line 904, in <module>
+    main()
+  File "/home/inhyuk/projects/dataScout/global_market_monitor.py", line 652, in main
+    df_list = get_kr_stock_list(trade_date=expected_date)
+  File "/home/inhyuk/projects/dataScout/global_market_monitor.py", line 342, in get_kr_stock_list
+    tickers = pykrx_stock.get_market_ticker_list(date_str, market=mkt)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/stock/stock_api.py", line 85, in get_market_ticker_list
+    s = krx.get_market_ticker_and_name(date, market)
+  File "/home/inhyuk/projects/ExportImportAutomation/venv/lib/python3.13/site-packages/pykrx/website/comm/util.py", line 19, in wrapper
+    logging.info(args, kwargs)
+Message: ('20261231', 'KOSDAQ')
+Arguments: ({},)
+KRX 로그인 시도...
+  로그인 ID: heyork1
+Error occurred in get_market_ticker_and_name: Expecting value: line 1 column 1 (char 0)
+2026-12-31 16:00:03,312 - INFO - Expecting value: line 1 column 1 (char 0)
+2026-12-31 16:00:03,313 - ERROR - Failed to fetch KR stock list: 'Industry'
+2026-12-31 16:00:03,313 - ERROR - Failed to load stock list metadata. Exiting.
